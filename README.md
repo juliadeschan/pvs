@@ -6,3 +6,7 @@
 - Parallelise dot-product.c code with MPI
 - Voluntary (of course Thursday is also voluntary) meeting on Wednesday to work on the exercises in a group session
 - Please, come prepared for Thursday
+
+## Homework till 26th November (deadline extended till 3rd (?) December
+ - optimieren des MPI codes in session-19th/helena/dot_product_helena.c 
+ - implementieren eines globalen broadcast über N MPI-Ränge die in einem statischen Ring arrangiert sind (nicht mittels MPI_BCast oder MPI_Reduce)
